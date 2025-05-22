@@ -6,10 +6,10 @@
 
 카테고리 | 문서 | 설명
 -- | -- | --
-🏗️ 아키텍처 | [[시스템 아키텍처 | system-architecture]]
-🚀 CI/CD | [[CI/CD 파이프라인 | cicd-pipeline]]
-☁️ 클라우드 | [[GCP 배포 가이드 | gcp-deployment]]
-📊 모니터링 | [[모니터링 시스템 | monitoring-system]]
+🏗️ 아키텍처 | [[시스템 아키텍처 \| system-architecture]]
+🚀 CI/CD | [[CI/CD 파이프라인 \| cicd-pipeline]]
+☁️ 클라우드 | [[GCP 배포 가이드 \| gcp-deployment]]
+📊 모니터링 | [[모니터링 시스템 \| monitoring-system]]
 
 
 <!-- notionvc: 847e3fee-b128-4905-ada0-c47111e40454 --><!--EndFragment-->
