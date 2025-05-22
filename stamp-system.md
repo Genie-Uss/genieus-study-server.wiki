@@ -5,8 +5,8 @@
 <h2>📖 주요 문서</h2>
 
 카테고리 | 문서 | 설명
--- | -- | --
-🏷️ 도장 관리 | [[도장 시스템 | stamp-system]]
+| -- | -- | -- |
+| 🏷️ 도장 관리 | [[도장 시스템 \| stamp-system-detail]] |
 
 <!-- notionvc: a815bee9-c914-4dc0-8967-62430f96efb1 --><!--EndFragment-->
 </body>
