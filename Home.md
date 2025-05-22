@@ -1,6 +1,10 @@
-# 🏠 Genieus Study 프로젝트 위키
+# Genieus Study 프로젝트 위키
 
+<div align="center">
+<img src="https://github.com/user-attachments/assets/59743dc4-b301-4632-bc14-554f3bd3e304" width="150" height="150" />
+<br/>
 스터디원들과 함께 성장하는 출석 관리 및 학습 인증 플랫폼의 기술 문서입니다.
+</div>
 
 ## 🎯 프로젝트 개요
 - **목적**: 체계적인 출석 관리와 학습 활동 인증
