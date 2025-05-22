@@ -13,6 +13,7 @@
 | 🔐 인증 | [[인증 시스템\|auth-system]] | 토큰 기반 인증/인가 |
 | 📅 출석 | [[출석 관리 시스템\|attendance-system]] | 스마트 출석 체크 |
 | 🎯 도장 | [[도장 시스템\|stamp-system]] | 학습 활동 인증 |
+| 🔔 학습 목표| [[학습 목표 시스템\|learning-goal-system]] | 알림 시스템 |
 | 🔔 알림 | [[알림 시스템\|notification-system]] | 알림 시스템 |
 | 🌐 운영환경 | [[운영환경\|dev]] | 운영환경 |
 
